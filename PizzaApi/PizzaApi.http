@@ -1,0 +1,34 @@
+@PizzaApi_HostAddress = http://localhost:5266
+
+GET {{PizzaApi_HostAddress}}/pizza/
+Accept: application/json
+
+###
+
+GET {{PizzaApi_HostAddress}}/pizza/1
+Accept: application/json
+
+###
+
+POST {{PizzaApi_HostAddress}}/pizza/
+Content-Type: application/json
+
+{
+	"name": "Hawaiian",
+	"isGlutenFree": false
+}
+
+###
+
+PUT {{PizzaApi_HostAddress}}/pizza/4
+Content-Type: application/json
+
+{
+	"id": 4,
+	"name": "Hawaiian",
+	"isGlutenFree": false
+}
+
+###
+
+DELETE {{PizzaApi_HostAddress}}/pizza/4
